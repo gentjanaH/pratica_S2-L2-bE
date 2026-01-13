@@ -15,8 +15,9 @@ public class Main {
         for (int i = 0; i < numero; i++) {
             System.out.println("Inserisci una parola: ");
             String parola = scanner.nextLine();
-            if (paroleInserite.contains(parola)) paroleDuplicate.add(parola);
-            else paroleInserite.add(parola);
+            if (paroleInserite.add(parola)) System.out.println("parola aggiunta");
+
+            else paroleDuplicate.add(parola);
 
         }
         System.out.println("Numero parole distinte: " + paroleInserite.size());
