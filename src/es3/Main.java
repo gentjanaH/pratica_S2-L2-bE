@@ -16,7 +16,10 @@ public class Main {
         System.out.println("Numero di Marta: " + rubrica.cercaNumero("Marta"));
 
         //Ricerca per numero
-
+        String nome = rubrica.cercaNome(463828);
+        if (nome != null) {
+            System.out.println("Il numero inserito appartiene a " + nome);
+        }
         //Elimina contatto
         rubrica.rimuoviContatto("Mario");
         rubrica.stampaContatti();

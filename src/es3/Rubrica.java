@@ -26,8 +26,16 @@ public class Rubrica {
             System.out.println("Contatto non trovato.");
         }
     }
+
     //3-Ricerca tramite numero
-    
+    public String cercaNome(Number numero) {
+        for (Map.Entry<String, Number> entry : contatti.entrySet()) {
+            if (entry.getValue().equals(numero)) {
+                return entry.getKey();
+            }
+        }
+        return null;
+    }
 
     //4-Ricerca numero tramite nome
     public Number cercaNumero(String nome) {
